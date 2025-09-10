@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRISS SHOP</title>
+    
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/grid.css">
+</head>
+
+<body>
+        <script src="js/script.js"></script>
+    <div class="main-layout">
+        
+        <input type="checkbox" id="mobile-sidebar-toggle" class="mobile-sidebar-checkbox">
+        
+        
+        <header class="header">
+            <label for="mobile-sidebar-toggle" class="mobile-menu-btn">
+                <span class="material-icons">menu</span>
+            </label>
+            <h1 class="logo-text">Criss Shop</h1>
+        </header>
+
+        <!-- aside -->
+        <aside class="mobile-sidebar">
+            <header class="mobile-sidebar-header">
+                <h3>Categorías</h3>
+                <label for="mobile-sidebar-toggle" class="close-mobile-sidebar">
+                    <span class="material-icons">close</span>
+                </label>
+            </header>
+            <nav class="mobile-sidebar-content">
+                <a href="#" class="mobile-sidebar-item" data-filter="todos">
+                    <span class="material-icons">view_module</span>
+                    Mostrar Todos
+                </a>
+                <a href="#" class="mobile-sidebar-item" data-filter="accesorios">
+                    <span class="material-icons">headphones</span>
+                    Accesorios
+                </a>
+                <a href="#" class="mobile-sidebar-item" data-filter="notebooks">
+                    <span class="material-icons">computer</span>
+                    Computación y Notebooks
+                </a>
+                <a href="#" class="mobile-sidebar-item" data-filter="partes">
+                    <span class="material-icons">category</span>
+                    Partes y Piezas
+                </a>
+            </nav>
+        </aside>
+
+        
+        <label for="mobile-sidebar-toggle" class="mobile-sidebar-overlay"></label>
+
+        <!-- desktop -->
+        <nav class="desktop-nav">
+            <section class="nav-left-items">
+                <div class="category-menu">
+                    <span class="material-icons">menu</span>
+                    <span class="category-text">Categorías</span>
+                    <!-- Menú lateral de categorías como aside -->
+                    <aside class="sidebar">
+                        <header class="sidebar-header">
+                            <h3>Selecciona una categoria</h3>
+                        </header>
+                        <nav class="sidebar-content">
+                            <a href="#" class="sidebar-item" data-filter="todos">
+                                <span class="material-icons">view_module</span>
+                                Mostrar Todos
+                            </a>
+                            <a href="#" class="sidebar-item" data-filter="accesorios">
+                                <span class="material-icons">headphones</span>
+                                Accesorios Gamers
+                            </a>
+                            <a href="#" class="sidebar-item" data-filter="notebooks">
+                                <span class="material-icons">computer</span>
+                                Notebooks y Tablets
+                            </a>
+                            <a href="#" class="sidebar-item" data-filter="partes">
+                                <span class="material-icons">category</span>
+                                Partes y Piezas
+                            </a>
+                        </nav>
+                    </aside>
+                </div>
+                <h1 class="logo-text">Criss Shop</h1>
+            </section>
+            <section class="nav-items-center">
+                <div class="nav-group">
+                    <a href="#" class="nav-item active">Ingresa</a>
+                    <span class="material-icons key-icon">vpn_key</span>
+                </div>
+                <div class="nav-group">
+                    <a href="#" class="nav-item">Mis compras</a>
+                    <span class="material-icons car-icon">shopping_cart</span>
+                </div>
+                <div class="nav-group">
+                    <a href="#" class="nav-item">Centro de ayuda</a>
+                    <span class="material-icons help-icon">help</span>
+                </div>
+                <div class="nav-group">
+                    <a href="#" class="nav-item">Contacto</a>
+                    <span class="material-icons phone-icon">phone</span>
+                </div>
+            </section>
+        </nav>
+
+        <!-- filtros y controles -->
+        <section class="filter-section">
+            <label for="sort-select">Ordenar Por:</label>
+            <select id="sort-select" class="sort-dropdown">
+                <option value="precio">Precio: Menor a Mayor</option>
+                <option value="modelo">Precio: Mayor a Menor</option>
+            </select>
+        </section>
+
+        <!-- MAIN -->
+        <main class="main-content">
+            <!--  productos -->
+            <section class="products-section">
+                <div class="products-grid">
+                    <article class="product-card" data-category="accesorios">
+                        <img src="src/1-.PNG" alt="Audifonos Gamers">
+                        <h3>Audifonos Gamers</h3>
+                        <div class="price-container">
+                            <p>Precio: $<span class="precio-inicial">45000</span></p>
+                            <p>Cantidad: 
+                                <span class="cantidad">0</span>
+                                <button onclick="sumar(this)">+</button>
+                                <button onclick="restar(this)">-</button>
+                            </p>
+                            <p>Total: $<span class="total">0</span></p>
+                        </div>
+                        <button class="add-to-cart">
+                            <span class="material-icons">shopping_cart</span>
+                            Agregar al carro
+                        </button>
+                    </article>
+
+                    <article class="product-card" data-category="accesorios">
+                        <img src="src/2-.PNG" alt="Microfono">
+                        <h3>Microfono</h3>
+                        <div class="price-container">
+                            <p>Precio: $<span class="precio-inicial">38990</span></p>
+                            <p>Cantidad: 
+                                <span class="cantidad">0</span>
+                                <button onclick="sumar(this)">+</button>
+                                <button onclick="restar(this)">-</button>
+                            </p>
+                            <p>Total: $<span class="total">0</span></p>
+                        </div>
+                        <button class="add-to-cart">
+                            <span class="material-icons">shopping_cart</span>
+                            Agregar al carro
+                        </button>
+                    </article>
+
+                    <article class="product-card" data-category="accesorios">
+                        <img src="src/3-.PNG" alt="Mouse Gamer">
+                        <h3>Mouse Gamer</h3>
+                        <div class="price-container">
+                            <p>Precio: $<span class="precio-inicial">30000</span></p>
+                            <p>Cantidad: 
+                                <span class="cantidad">0</span>
+                                <button onclick="sumar(this)">+</button>
+                                <button onclick="restar(this)">-</button>
+                            </p>
+                            <p>Total: $<span class="total">0</span></p>
+                        </div>
+                        <button class="add-to-cart">
+                            <span class="material-icons">shopping_cart</span>
+                            Agregar al carro
+                        </button>
+                    </article>
+
+                    <article class="product-card" data-category="partes">
+                        <img src="src/4-.PNG" alt="Disco SSD">
+                        <h3>Disco SSD</h3>
+                        <div class="price-container">
+                            <p>Precio: $<span class="precio-inicial">20000</span></p>
+                            <p>Cantidad: 
+                                <span class="cantidad">0</span>
+                                <button onclick="sumar(this)">+</button>
+                                <button onclick="restar(this)">-</button>
+                            </p>
+                            <p>Total: $<span class="total">0</span></p>
+                        </div>
+                        <button class="add-to-cart">
+                            <span class="material-icons">shopping_cart</span>
+                            Agregar al carro
+                        </button>
+                    </article>
+
+                    <article class="product-card" data-category="accesorios">
+                        <img src="src/5-.PNG" alt="Teclado">
+                        <h3>Teclado</h3>
+                        <div class="price-container">
+                            <p>Precio: $<span class="precio-inicial">25000</span></p>
+                            <p>Cantidad: 
+                                <span class="cantidad">0</span>
+                                <button onclick="sumar(this)">+</button>
+                                <button onclick="restar(this)">-</button>
+                            </p>
+                            <p>Total: $<span class="total">0</span></p>
+                        </div>
+                        <button class="add-to-cart">
+                            <span class="material-icons">shopping_cart</span>
+                            Agregar al carro
+                        </button>
+                    </article>
+
+                    <article class="product-card" data-category="notebooks">
+                        <img src="src/6-.PNG" alt="Tablet">
+                        <h3>Tablet</h3>
+                        <div class="price-container">
+                            <p>Precio: $<span class="precio-inicial">80000</span></p>
+                            <p>Cantidad: 
+                                <span class="cantidad">0</span>
+                                <button onclick="sumar(this)">+</button>
+                                <button onclick="restar(this)">-</button>
+                            </p>
+                            <p>Total: $<span class="total">0</span></p>
+                        </div>
+                        <button class="add-to-cart">
+                            <span class="material-icons">shopping_cart</span>
+                            Agregar al carro
+                        </button>
+                    </article>
+
+                    <article class="product-card" data-category="partes">
+                        <img src="src/7-.PNG" alt="Monitor">
+                        <h3>Monitor</h3>
+                        <div class="price-container">
+                            <p>Precio: $<span class="precio-inicial">100000</span></p>
+                            <p>Cantidad: 
+                                <span class="cantidad">0</span>
+                                <button onclick="sumar(this)">+</button>
+                                <button onclick="restar(this)">-</button>
+                            </p>
+                            <p>Total: $<span class="total">0</span></p>
+                        </div>
+                        <button class="add-to-cart">
+                            <span class="material-icons">shopping_cart</span>
+                            Agregar al carro
+                        </button>
+                    </article>
+
+                    <article class="product-card" data-category="partes">
+                        <img src="src/8-.PNG" alt="Gabinete">
+                        <h3>Gabinete</h3>
+                        <div class="price-container">
+                            <p>Precio: $<span class="precio-inicial">50000</span></p>
+                            <p>Cantidad: 
+                                <span class="cantidad">0</span>
+                                <button onclick="sumar(this)">+</button>
+                                <button onclick="restar(this)">-</button>
+                            </p>
+                            <p>Total: $<span class="total">0</span></p>
+                        </div>
+                        <button class="add-to-cart">
+                            <span class="material-icons">shopping_cart</span>
+                            Agregar al carro
+                        </button>
+                    </article>
+
+                    <article class="product-card" data-category="notebooks">
+                        <img src="src/9-.PNG" alt="Notebook">
+                        <h3>Notebook</h3>
+                        <div class="price-container">
+                            <p>Precio: $<span class="precio-inicial">350000</span></p>
+                            <p>Cantidad: 
+                                <span class="cantidad">0</span>
+                                <button onclick="sumar(this)">+</button>
+                                <button onclick="restar(this)">-</button>
+                            </p>
+                            <p>Total: $<span class="total">0</span></p>
+                        </div>
+                        <button class="add-to-cart">
+                            <span class="material-icons">shopping_cart</span>
+                            Agregar al carro
+                        </button>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <section class="footer-section">
+                    <h3>Criss Shop</h3>
+                    <p>&copy; 2025 Cristóbal González</p>
+                    <p>Todos los derechos reservados</p>
+                </section>
+
+                <section class="footer-section">
+                    <h4>Contacto</h4>
+                    <address>
+                        <p><span class="material-icons">phone</span> +56 9 8765 4321</p>
+                    </address>
+                    <h4>Horario de Atención</h4>
+                    <p>Lunes a Viernes: 9:00 - 18:00</p>
+                    <p>Sábados: 10:00 - 14:00</p>
+                </section>
+
+                <section class="footer-section">
+                    <h4>Síguenos</h4>
+                    <nav class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <span class="material-icons">facebook</span>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <span class="material-icons">camera_alt</span>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <span class="material-icons">alternate_email</span>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="WhatsApp">
+                            <span class="material-icons">chat</span>
+                        </a>
+                    </nav>
+                </section>
+            </div>
+        </footer>
+    </div>
+
+    
+    
+</body>
+
+</html>
